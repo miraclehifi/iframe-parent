@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\Coding\\\\work\\\\study\\\\iframe-parent\\\\src\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(rm -rf \"d:/Coding/work/study/iframe-parent/src/components/ocr\" \"d:/Coding/work/study/iframe-parent/src/components/table\" \"d:/Coding/work/study/iframe-parent/src/components/panels\")",
+      "Bash(rm -f \"d:/Coding/work/study/iframe-parent/src/hooks/useOCR.ts\" \"d:/Coding/work/study/iframe-parent/src/hooks/useSync.ts\")",
+      "Bash(rm -f \"d:/Coding/work/study/iframe-parent/src/lib/api.ts\" \"d:/Coding/work/study/iframe-parent/src/lib/baidu-ocr.ts\" \"d:/Coding/work/study/iframe-parent/src/lib/ocr-parser.ts\" \"d:/Coding/work/study/iframe-parent/src/lib/config.ts\")",
+      "Bash(rm -f \"d:/Coding/work/study/iframe-parent/src/types/fabric.ts\")",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

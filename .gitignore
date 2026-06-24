@@ -1,0 +1,5 @@
+.claude/rules/sdd/
+node_modules
+dist
+.env.local
+.env*.local
