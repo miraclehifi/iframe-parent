@@ -4,7 +4,7 @@ export function Header() {
       <div className="flex items-center gap-2">
         <i className="fa-solid fa-layer-group text-lg text-blue-400" />
         <div>
-          <div className="text-sm font-bold leading-tight">一分三科面料组</div>
+          <div className="text-sm font-bold leading-tight">父容器</div>
           <div className="text-[10px] text-blue-300 leading-tight">智能录入系统</div>
         </div>
       </div>

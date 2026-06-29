@@ -8,7 +8,9 @@
       "Bash(rm -f \"d:/Coding/work/study/iframe-parent/src/hooks/useOCR.ts\" \"d:/Coding/work/study/iframe-parent/src/hooks/useSync.ts\")",
       "Bash(rm -f \"d:/Coding/work/study/iframe-parent/src/lib/api.ts\" \"d:/Coding/work/study/iframe-parent/src/lib/baidu-ocr.ts\" \"d:/Coding/work/study/iframe-parent/src/lib/ocr-parser.ts\" \"d:/Coding/work/study/iframe-parent/src/lib/config.ts\")",
       "Bash(rm -f \"d:/Coding/work/study/iframe-parent/src/types/fabric.ts\")",
-      "Bash(npx tsc *)"
+      "Bash(npx tsc *)",
+      "Bash(pnpm tsc *)",
+      "Bash(npx eslint *)"
     ]
   }
 }
