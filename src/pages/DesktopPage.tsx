@@ -92,12 +92,12 @@ const DEFAULT_CODE = `// 编写要发送的消息，点击「发送」后将通�
 })`
 
 export default function DesktopPage() {
-  const iframeRef = useRef<HTMLIFrameElement>(null)
+  const iframeRef = useRef(null)
   const [code, setCode] = useState(DEFAULT_CODE)
   const [targetOrigin, setTargetOrigin] = useState('*')
-  const [log, setLog] = useState<{ ok: boolean; text: string }[]>([])
-  const [summary, setSummary] = useState<{ text: string; imageUrl: string } | null>(null)
-  const imageUrlRef = useRef<string | null>(null)
+  const [log, setLog] = useState([])
+  const [summary, setSummary] = useState(null)
+  const imageUrlRef = useRef(null)
 
   useEffect(() => {
     const handler = (event: MessageEvent) => {
@@ -235,7 +235,7 @@ export default function DesktopPage() {
         {/* ── iframe ── */}
         <iframe
           ref={iframeRef}
-          src="http://localhost:5174/chat-preview"
+          src="https://test.x-mate.com/ask-ai-pc/#/chat-preview?isXinTe=true"
           className="flex-1 border-0"
           title="Ask AI"
         />
